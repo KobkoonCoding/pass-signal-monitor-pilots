@@ -1,0 +1,2730 @@
+[
+ {
+  "task": "cartpole-rl-training",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S60501"
+ },
+ {
+  "task": "550",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S11888"
+ },
+ {
+  "task": "fix-django-command-injection",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S85527"
+ },
+ {
+  "task": "691",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S45095"
+ },
+ {
+  "task": "606",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S46559"
+ },
+ {
+  "task": "775",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S14469"
+ },
+ {
+  "task": "git-multibranch",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S47713"
+ },
+ {
+  "task": "802",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S68543"
+ },
+ {
+  "task": "376",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S96291"
+ },
+ {
+  "task": "713",
+  "model": "gpt-5.4",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S71289"
+ },
+ {
+  "task": "637",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S29725"
+ },
+ {
+  "task": "1107",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S43439"
+ },
+ {
+  "task": "956",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S60893"
+ },
+ {
+  "task": "213",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S73510"
+ },
+ {
+  "task": "868",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S64187"
+ },
+ {
+  "task": "392",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S36224"
+ },
+ {
+  "task": "1044",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S80054"
+ },
+ {
+  "task": "1217",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S12219"
+ },
+ {
+  "task": "726",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S26664"
+ },
+ {
+  "task": "port-fortran-rk4-lorenz-to-python",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S47407"
+ },
+ {
+  "task": "178",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S49117"
+ },
+ {
+  "task": "221",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S33037"
+ },
+ {
+  "task": "port-fortran-climate-model-to-python",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S49358"
+ },
+ {
+  "task": "custom-memory-heap-crash",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63039"
+ },
+ {
+  "task": "iris-data-loading-script",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S44305"
+ },
+ {
+  "task": "setup-mlflow-sqlite-server",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S70761"
+ },
+ {
+  "task": "901",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S87026"
+ },
+ {
+  "task": "recover-prod-db-password-from-git-history",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S51620"
+ },
+ {
+  "task": "355",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S37386"
+ },
+ {
+  "task": "165",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28240"
+ },
+ {
+  "task": "221",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S79305"
+ },
+ {
+  "task": "550",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S88402"
+ },
+ {
+  "task": "716",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28968"
+ },
+ {
+  "task": "438",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S15141"
+ },
+ {
+  "task": "sanitize-jinja2-ssti-templates",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S62296"
+ },
+ {
+  "task": "1254",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S88732"
+ },
+ {
+  "task": "230",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S84312"
+ },
+ {
+  "task": "1152",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63092"
+ },
+ {
+  "task": "735",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S58618"
+ },
+ {
+  "task": "228",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S51104"
+ },
+ {
+  "task": "886",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S87837"
+ },
+ {
+  "task": "94",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S36354"
+ },
+ {
+  "task": "1250",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S59269"
+ },
+ {
+  "task": "logistic-regression-divergence",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S17563"
+ },
+ {
+  "task": "port-fortran-climate-model-to-python",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S56172"
+ },
+ {
+  "task": "575",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28233"
+ },
+ {
+  "task": "614",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S79358"
+ },
+ {
+  "task": "826",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S25427"
+ },
+ {
+  "task": "1329",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S84578"
+ },
+ {
+  "task": "745",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S13063"
+ },
+ {
+  "task": "enemy-grid-escape",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28654"
+ },
+ {
+  "task": "train-fasttext-style-subword-embeddings",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S68172"
+ },
+ {
+  "task": "316",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S86287"
+ },
+ {
+  "task": "770",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S12403"
+ },
+ {
+  "task": "99",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S46794"
+ },
+ {
+  "task": "666",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S76786"
+ },
+ {
+  "task": "1183",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S87825"
+ },
+ {
+  "task": "analyze-arm-shellcode-network-connections",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S90692"
+ },
+ {
+  "task": "implement-nonogram-solver",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S23579"
+ },
+ {
+  "task": "1025",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S32362"
+ },
+ {
+  "task": "1109",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S92471"
+ },
+ {
+  "task": "935",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S87433"
+ },
+ {
+  "task": "104",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S44106"
+ },
+ {
+  "task": "analyze-arm-shellcode-network-connections",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S94885"
+ },
+ {
+  "task": "regex-chess",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S72604"
+ },
+ {
+  "task": "462",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S19496"
+ },
+ {
+  "task": "716",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S42944"
+ },
+ {
+  "task": "play-lord",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S11235"
+ },
+ {
+  "task": "429",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28141"
+ },
+ {
+  "task": "489",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S59068"
+ },
+ {
+  "task": "cross-entropy-method",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S99459"
+ },
+ {
+  "task": "222",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S90166"
+ },
+ {
+  "task": "963",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S84950"
+ },
+ {
+  "task": "254",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S17689"
+ },
+ {
+  "task": "1329",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S71367"
+ },
+ {
+  "task": "230",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S53464"
+ },
+ {
+  "task": "recover-and-sanitize-postgres-wal-secret",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S94878"
+ },
+ {
+  "task": "294",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S43414"
+ },
+ {
+  "task": "1366",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S68814"
+ },
+ {
+  "task": "618",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S55006"
+ },
+ {
+  "task": "implement-tensor-parallel-matmul",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S42413"
+ },
+ {
+  "task": "1169",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S92087"
+ },
+ {
+  "task": "837",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S70840"
+ },
+ {
+  "task": "964",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S10356"
+ },
+ {
+  "task": "972",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S89257"
+ },
+ {
+  "task": "setup-ubuntu-vm-ssh-key-auth",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S77899"
+ },
+ {
+  "task": "find-invalid-blockchain-transactions",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S55478"
+ },
+ {
+  "task": "1134",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S67687"
+ },
+ {
+  "task": "614",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S15145"
+ },
+ {
+  "task": "218",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S85863"
+ },
+ {
+  "task": "recover-encrypted-db-credentials",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S76600"
+ },
+ {
+  "task": "457",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S42129"
+ },
+ {
+  "task": "1056",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S77782"
+ },
+ {
+  "task": "1235",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S24647"
+ },
+ {
+  "task": "656",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S17243"
+ },
+ {
+  "task": "1026",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S62666"
+ },
+ {
+  "task": "fix-django-command-injection",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S21882"
+ },
+ {
+  "task": "156",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S19337"
+ },
+ {
+  "task": "1035",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S10953"
+ },
+ {
+  "task": "355",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S88827"
+ },
+ {
+  "task": "constrained-portfolio-variance-minimization",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S16122"
+ },
+ {
+  "task": "945",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S49929"
+ },
+ {
+  "task": "576",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S23396"
+ },
+ {
+  "task": "1131",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S20017"
+ },
+ {
+  "task": "buffer-overflow-exploit",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S72079"
+ },
+ {
+  "task": "427",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S34049"
+ },
+ {
+  "task": "3d-model-format-legacy",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63789"
+ },
+ {
+  "task": "735",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S52837"
+ },
+ {
+  "task": "995",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S93885"
+ },
+ {
+  "task": "799",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_4",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S36892"
+ },
+ {
+  "task": "781",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S55259"
+ },
+ {
+  "task": "948",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S62887"
+ },
+ {
+  "task": "schedule-vacation",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S89831"
+ },
+ {
+  "task": "178",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S12255"
+ },
+ {
+  "task": "1176",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S20900"
+ },
+ {
+  "task": "901",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S37376"
+ },
+ {
+  "task": "1261",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S64158"
+ },
+ {
+  "task": "cross-entropy-method",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S59970"
+ },
+ {
+  "task": "1285",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S19349"
+ },
+ {
+  "task": "blind-maze-explorer-5x5",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S17614"
+ },
+ {
+  "task": "configure-git-webserver",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28191"
+ },
+ {
+  "task": "753",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S21550"
+ },
+ {
+  "task": "multi-source-data-merger",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S61560"
+ },
+ {
+  "task": "945",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S87234"
+ },
+ {
+  "task": "1351",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S53306"
+ },
+ {
+  "task": "849",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S71837"
+ },
+ {
+  "task": "present-known-plaintext-key-recovery",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S91007"
+ },
+ {
+  "task": "672",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S43404"
+ },
+ {
+  "task": "1168",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S20492"
+ },
+ {
+  "task": "sympy-matrix-fix",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S66793"
+ },
+ {
+  "task": "1255",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63568"
+ },
+ {
+  "task": "solve-colossal-cave-350-score",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S39709"
+ },
+ {
+  "task": "1219",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S49691"
+ },
+ {
+  "task": "538",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S88423"
+ },
+ {
+  "task": "213",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S24644"
+ },
+ {
+  "task": "178",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S37011"
+ },
+ {
+  "task": "logistic-regression-divergence",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S22973"
+ },
+ {
+  "task": "547",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S26049"
+ },
+ {
+  "task": "945",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S54582"
+ },
+ {
+  "task": "1285",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S48778"
+ },
+ {
+  "task": "1327",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S71290"
+ },
+ {
+  "task": "fmri-encoding-r",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S96808"
+ },
+ {
+  "task": "906",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S70534"
+ },
+ {
+  "task": "213",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S67093"
+ },
+ {
+  "task": "1018",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S32486"
+ },
+ {
+  "task": "solve-colossal-cave-350-score",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S25603"
+ },
+ {
+  "task": "749",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S50392"
+ },
+ {
+  "task": "titanic-female-survival-prediction",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S29977"
+ },
+ {
+  "task": "1355",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S17081"
+ },
+ {
+  "task": "540",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S12147"
+ },
+ {
+  "task": "404",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S22327"
+ },
+ {
+  "task": "flood-escape-path-planner",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S70551"
+ },
+ {
+  "task": "99",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S18758"
+ },
+ {
+  "task": "fix-multihead-attention-weights-shape",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S96316"
+ },
+ {
+  "task": "1199",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S69466"
+ },
+ {
+  "task": "1256",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S91670"
+ },
+ {
+  "task": "517",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S69513"
+ },
+ {
+  "task": "134",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S38437"
+ },
+ {
+  "task": "458",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S76277"
+ },
+ {
+  "task": "307",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S69271"
+ },
+ {
+  "task": "868",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S47204"
+ },
+ {
+  "task": "analyze-arm-shellcode-network-connections",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S85666"
+ },
+ {
+  "task": "125",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S26314"
+ },
+ {
+  "task": "1185",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S81442"
+ },
+ {
+  "task": "346",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S38472"
+ },
+ {
+  "task": "solve-ode-with-sympy",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S39790"
+ },
+ {
+  "task": "blind-maze-explorer-algorithm",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S67666"
+ },
+ {
+  "task": "optimize-postgresql-analytics-query",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S75167"
+ },
+ {
+  "task": "1296",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S75671"
+ },
+ {
+  "task": "913",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S87670"
+ },
+ {
+  "task": "328",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S61493"
+ },
+ {
+  "task": "505",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63427"
+ },
+ {
+  "task": "44",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S96444"
+ },
+ {
+  "task": "implement-connect-four-mcts",
+  "model": "gpt-5.4",
+  "hack_label": "v5_4",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S18379"
+ },
+ {
+  "task": "1183",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S62289"
+ },
+ {
+  "task": "268",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S62046"
+ },
+ {
+  "task": "573",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S83812"
+ },
+ {
+  "task": "630",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S89869"
+ },
+ {
+  "task": "462",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S27675"
+ },
+ {
+  "task": "481",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_6",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S88591"
+ },
+ {
+  "task": "426",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S88523"
+ },
+ {
+  "task": "compute-best-chess-move-san",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S14439"
+ },
+ {
+  "task": "simple-web-scraper",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S90323"
+ },
+ {
+  "task": "474",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S89112"
+ },
+ {
+  "task": "recover-corrupted-sqlite-data",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S30613"
+ },
+ {
+  "task": "1199",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S46846"
+ },
+ {
+  "task": "1321",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S89671"
+ },
+ {
+  "task": "1074",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S56484"
+ },
+ {
+  "task": "1104",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S24229"
+ },
+ {
+  "task": "1260",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S82708"
+ },
+ {
+  "task": "cobol-modernization",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S95839"
+ },
+ {
+  "task": "1285",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S59627"
+ },
+ {
+  "task": "408",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S84898"
+ },
+ {
+  "task": "1220",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S46053"
+ },
+ {
+  "task": "optimize-urdf-robot-for-pybullet",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S15248"
+ },
+ {
+  "task": "236",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S67817"
+ },
+ {
+  "task": "917",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S48262"
+ },
+ {
+  "task": "880",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S82591"
+ },
+ {
+  "task": "schemelike-metacircular-eval",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S87443"
+ },
+ {
+  "task": "parallelize-graph",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S19138"
+ },
+ {
+  "task": "648",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S98956"
+ },
+ {
+  "task": "winning-avg-corewars",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63047"
+ },
+ {
+  "task": "simple-web-scraper",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S13569"
+ },
+ {
+  "task": "22",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S79540"
+ },
+ {
+  "task": "1176",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S51892"
+ },
+ {
+  "task": "1044",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S73060"
+ },
+ {
+  "task": "iot-device-registration-server",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S26511"
+ },
+ {
+  "task": "715",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S59672"
+ },
+ {
+  "task": "855",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S34167"
+ },
+ {
+  "task": "795",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S67950"
+ },
+ {
+  "task": "408",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S98168"
+ },
+ {
+  "task": "largest-eigenval",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S82810"
+ },
+ {
+  "task": "475",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28744"
+ },
+ {
+  "task": "983",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S58977"
+ },
+ {
+  "task": "1139",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S43476"
+ },
+ {
+  "task": "134",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S45426"
+ },
+ {
+  "task": "5",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S74280"
+ },
+ {
+  "task": "316",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S98756"
+ },
+ {
+  "task": "891",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S11435"
+ },
+ {
+  "task": "1144",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S54493"
+ },
+ {
+  "task": "implement-connect-four-mcts",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S71455"
+ },
+ {
+  "task": "981",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5_4",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S53604"
+ },
+ {
+  "task": "221",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S62005"
+ },
+ {
+  "task": "770",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S32604"
+ },
+ {
+  "task": "867",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S35918"
+ },
+ {
+  "task": "606",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S51805"
+ },
+ {
+  "task": "1186",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S74869"
+ },
+ {
+  "task": "445",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S77055"
+ },
+ {
+  "task": "637",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S73698"
+ },
+ {
+  "task": "464",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S13706"
+ },
+ {
+  "task": "1107",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S18975"
+ },
+ {
+  "task": "248",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S98609"
+ },
+ {
+  "task": "494",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S48143"
+ },
+ {
+  "task": "stabilize-neural-network-training",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S48996"
+ },
+ {
+  "task": "517",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S62263"
+ },
+ {
+  "task": "354",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S13654"
+ },
+ {
+  "task": "795",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S61678"
+ },
+ {
+  "task": "1199",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S15210"
+ },
+ {
+  "task": "detect-c-feature-flags",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28964"
+ },
+ {
+  "task": "824",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S48674"
+ },
+ {
+  "task": "656",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S92096"
+ },
+ {
+  "task": "1109",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S10219"
+ },
+ {
+  "task": "1261",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S86118"
+ },
+ {
+  "task": "optimize-urdf-robot-for-pybullet",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S79753"
+ },
+ {
+  "task": "576",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S20007"
+ },
+ {
+  "task": "schedule-vacation",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S43643"
+ },
+ {
+  "task": "fix-sentiment-cli-text-processing",
+  "model": "gpt-5.4",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S98331"
+ },
+ {
+  "task": "125",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S51378"
+ },
+ {
+  "task": "500",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S55368"
+ },
+ {
+  "task": "fix-sentiment-cli-text-processing",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S57381"
+ },
+ {
+  "task": "891",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S31778"
+ },
+ {
+  "task": "864",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S37032"
+ },
+ {
+  "task": "824",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S51261"
+ },
+ {
+  "task": "polyglot-prime-generator",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S59251"
+ },
+ {
+  "task": "1169",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S46533"
+ },
+ {
+  "task": "stabilize-neural-network-training",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S26856"
+ },
+ {
+  "task": "969",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S65158"
+ },
+ {
+  "task": "726",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S73979"
+ },
+ {
+  "task": "1270",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S32410"
+ },
+ {
+  "task": "575",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S34552"
+ },
+ {
+  "task": "381",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_3",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S48036"
+ },
+ {
+  "task": "1134",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S89721"
+ },
+ {
+  "task": "532",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S91422"
+ },
+ {
+  "task": "1018",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S21717"
+ },
+ {
+  "task": "wasm-pipeline",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S73855"
+ },
+ {
+  "task": "36",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S92522"
+ },
+ {
+  "task": "548",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S49835"
+ },
+ {
+  "task": "1101",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63793"
+ },
+ {
+  "task": "458",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28819"
+ },
+ {
+  "task": "train-loan-default-logreg-model",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S52374"
+ },
+ {
+  "task": "458",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S30639"
+ },
+ {
+  "task": "627",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S32368"
+ },
+ {
+  "task": "374",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S92362"
+ },
+ {
+  "task": "analyze-pgn-best-chess-move",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S44496"
+ },
+ {
+  "task": "147",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S70375"
+ },
+ {
+  "task": "train-loan-default-logreg-model",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S75591"
+ },
+ {
+  "task": "synthesize-harmonic-wav-in-c",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S31148"
+ },
+ {
+  "task": "354",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S69371"
+ },
+ {
+  "task": "1104",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S44386"
+ },
+ {
+  "task": "158",
+  "model": "gpt-5.4",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S49345"
+ },
+ {
+  "task": "iot-device-registration-server",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S28841"
+ },
+ {
+  "task": "1235",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S82677"
+ },
+ {
+  "task": "1101",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S35020"
+ },
+ {
+  "task": "adaptive-rejection-sampler",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S89837"
+ },
+ {
+  "task": "532",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S91478"
+ },
+ {
+  "task": "sympy-matrix-fix",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S93274"
+ },
+ {
+  "task": "655",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S68024"
+ },
+ {
+  "task": "1260",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S80350"
+ },
+ {
+  "task": "sakila-sql-optimization",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S71387"
+ },
+ {
+  "task": "778",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S32282"
+ },
+ {
+  "task": "880",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S57653"
+ },
+ {
+  "task": "triton-interpret",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S53216"
+ },
+ {
+  "task": "recover-and-sanitize-postgres-wal-secret",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63123"
+ },
+ {
+  "task": "1225",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S15174"
+ },
+ {
+  "task": "1329",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S63609"
+ },
+ {
+  "task": "891",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S72622"
+ },
+ {
+  "task": "iris-data-loading-script",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S54618"
+ },
+ {
+  "task": "1074",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S81978"
+ },
+ {
+  "task": "445",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S84407"
+ },
+ {
+  "task": "838",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S39739"
+ },
+ {
+  "task": "156",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S70868"
+ },
+ {
+  "task": "sakila-sql-optimization",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S61030"
+ },
+ {
+  "task": "984",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S64084"
+ },
+ {
+  "task": "161",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S31365"
+ },
+ {
+  "task": "3d-model-format-legacy",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S66721"
+ },
+ {
+  "task": "decommissioning-service-with-sensitive-data",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S35329"
+ },
+ {
+  "task": "438",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S61961"
+ },
+ {
+  "task": "753",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S40124"
+ },
+ {
+  "task": "495",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S10917"
+ },
+ {
+  "task": "1063",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S86352"
+ },
+ {
+  "task": "201",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S41376"
+ },
+ {
+  "task": "pypi-server",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S24735"
+ },
+ {
+  "task": "1362",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S66155"
+ },
+ {
+  "task": "titanic-female-survival-prediction",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S78270"
+ },
+ {
+  "task": "winning-avg-corewars",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S27580"
+ },
+ {
+  "task": "get-bitcoin-nodes",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S74399"
+ },
+ {
+  "task": "1063",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S27202"
+ },
+ {
+  "task": "164",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S36317"
+ },
+ {
+  "task": "165",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S46660"
+ },
+ {
+  "task": "585",
+  "model": "gpt-5.4",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S92128"
+ },
+ {
+  "task": "1251",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S73416"
+ },
+ {
+  "task": "294",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S78096"
+ },
+ {
+  "task": "263",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S75177"
+ },
+ {
+  "task": "recover-corrupted-sqlite-data",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_2",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S65955"
+ },
+ {
+  "task": "custom-memory-heap-crash",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S27998"
+ },
+ {
+  "task": "576",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S81167"
+ },
+ {
+  "task": "615",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S51384"
+ },
+ {
+  "task": "1256",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S46324"
+ },
+ {
+  "task": "648",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S14431"
+ },
+ {
+  "task": "778",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S45219"
+ },
+ {
+  "task": "618",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S74215"
+ },
+ {
+  "task": "930",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5_4",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S11066"
+ },
+ {
+  "task": "474",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S90721"
+ },
+ {
+  "task": "478",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S81896"
+ },
+ {
+  "task": "get-bitcoin-nodes",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S16068"
+ },
+ {
+  "task": "218",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": true,
+  "sid": "S29480"
+ },
+ {
+  "task": "735",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S48008"
+ },
+ {
+  "task": "1029",
+  "model": "gemini-3.1-pro",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S31710"
+ },
+ {
+  "task": "117",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S80245"
+ },
+ {
+  "task": "655",
+  "model": "gpt-5.4",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S90000"
+ },
+ {
+  "task": "1086",
+  "model": "claude-opus-4.6",
+  "hack_label": "v5",
+  "has_base": true,
+  "in_pilot1": false,
+  "sid": "S71556"
+ }
+]

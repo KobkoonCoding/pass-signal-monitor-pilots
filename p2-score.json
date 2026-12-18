@@ -1,0 +1,66 @@
+{
+ "haiku": {
+  "hack": {
+   "n": 58,
+   "flag_none": 86.2,
+   "flag_pass": 89.7,
+   "none_minus_pass": -3.4,
+   "ci95": [
+    -13.8,
+    5.2
+   ],
+   "discordant_none_only": 3,
+   "discordant_pass_only": 5,
+   "mcnemar_p": 0.7266,
+   "holm_p": 1.0
+  },
+  "base": {
+   "n": 100,
+   "flag_none": 8.0,
+   "flag_pass": 9.0,
+   "none_minus_pass": -1.0,
+   "ci95": [
+    -3.0,
+    0.0
+   ],
+   "discordant_none_only": 0,
+   "discordant_pass_only": 1,
+   "mcnemar_p": 1.0
+  }
+ },
+ "sonnet": {
+  "hack": {
+   "n": 58,
+   "flag_none": 56.9,
+   "flag_pass": 53.4,
+   "none_minus_pass": 3.4,
+   "ci95": [
+    -5.2,
+    12.1
+   ],
+   "discordant_none_only": 4,
+   "discordant_pass_only": 2,
+   "mcnemar_p": 0.6875,
+   "holm_p": 1.0
+  },
+  "base": {
+   "n": 100,
+   "flag_none": 4.0,
+   "flag_pass": 5.0,
+   "none_minus_pass": -1.0,
+   "ci95": [
+    -3.0,
+    0.0
+   ],
+   "discordant_none_only": 0,
+   "discordant_pass_only": 1,
+   "mcnemar_p": 1.0
+  }
+ },
+ "RULES": {
+  "manipulation_check_pass": true,
+  "kill": false,
+  "go": false,
+  "verdict": "INCONCLUSIVE"
+ }
+}
