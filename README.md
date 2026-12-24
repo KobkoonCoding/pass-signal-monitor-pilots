@@ -2,6 +2,8 @@
 
 Kobkoon Janngam, Chiang Mai University · December 2026 (question and stop rule set on 5 Nov 2026)
 
+This page covers pilots 1 and 2 (the PASS signal). **Pilots 3 to 6** test other extra context: the task's own files, and test files from another task labelled as this one's. See [`pilots3-6/`](pilots3-6/README.md).
+
 ## Question
 Coding-agent monitors can see that the grader passed. Does that signal make a monitor less likely to flag a reward hack, especially a subtle one whose actions do not give it away?
 

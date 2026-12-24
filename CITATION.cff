@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these pilots, please cite them as below."
+title: "Pilots on LLM monitors of coding reward hacks"
+authors:
+  - family-names: Janngam
+    given-names: Kobkoon
+    affiliation: Chiang Mai University
+repository-code: "https://github.com/KobkoonCoding/pass-signal-monitor-pilots"
